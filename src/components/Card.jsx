@@ -1,23 +1,25 @@
-import { useEffect, useState } from "react";
 import Button from "react-bootstrap/Button";
 import Card from "react-bootstrap/Card";
 import { useNavigate } from "react-router-dom";
 
-function Cardex() {
-  const [lesson, setLesson] = useState([]);
+function Cardex({ lesson }) {
   const navigate = useNavigate();
 
-  useEffect(() => {});
   return (
     <Card style={{ width: "18rem" }}>
-      <Card.Img variant="top" src="holder.js/100px180" />
+      <Card.Img
+        variant="top"
+        src={lesson.lessonImage}
+        onClick={() => navigate(`/detail/${lesson.id}`)}
+        style={{ cursor: "pointer" }}
+      />
       <Card.Body>
-        <Card.Title>Card Title</Card.Title>
+        <Card.Title>{lesson.lessonTitle}</Card.Title>
         <Card.Text>
-          Some quick example text to build on the card title and make up the
-          bulk of the card's content.
+          <p>level: {lesson.level}</p>
+          <p>level: {lesson.estimatedTime}</p>
         </Card.Text>
-        <Button variant="primary">Go somewhere</Button>
+        <Button variant="primary">Start Lesson</Button>
       </Card.Body>
     </Card>
   );

@@ -14,7 +14,7 @@ function NavBar() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto">
-            <Nav.Link as={Link} to={"/allLessons"}>
+            <Nav.Link as={Link} to={"/se192240/allLessons"}>
               All Lessons
             </Nav.Link>
             <Nav.Link as={Link} to={"/completedLessons"}>
