@@ -35,7 +35,6 @@ export const addLessons = async (lesson) => {
 export const updateLesson = async (id, lesson) => {
   try {
     const res = await axios.put(`${api}/${id}`, lesson);
-
     return res.data;
   } catch (e) {
     console.log(e.toString());

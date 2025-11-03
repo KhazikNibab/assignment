@@ -14,11 +14,14 @@ function NavBar() {
         <Navbar.Toggle aria-controls="basic-navbar-nav" />
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto">
-            <Nav.Link as={Link} to={"/se192240/allLessons"}>
+            <Nav.Link as={Link} to={"/se192240/all-lessons"}>
               All Lessons
             </Nav.Link>
-            <Nav.Link as={Link} to={"/completedLessons"}>
+            <Nav.Link as={Link} to={"/se192240/completed-lessons"}>
               Completed Lessons
+            </Nav.Link>
+            <Nav.Link as={Link} to={"/addLesson"}>
+              Add Lesson
             </Nav.Link>
             {/* <NavDropdown title="Dropdown" id="basic-nav-dropdown">
               <NavDropdown.Item href="#action/3.1">Action</NavDropdown.Item>
